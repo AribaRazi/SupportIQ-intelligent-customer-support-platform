@@ -1,0 +1,9 @@
+SHIPPING AND DELIVERY SUPPORT
+
+1. Customers can track their orders using the order tracking ID.
+2. Delivery timelines depend on the shipping provider and destination.
+3. Delayed deliveries should be investigated using the tracking ID.
+4. Customers should contact support if tracking information
+   has not updated for an extended period.
+5. Damaged or missing deliveries should be reported with
+   the order ID and relevant evidence.

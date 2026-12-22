@@ -1,0 +1,17 @@
+PAYMENT SUPPORT FAQ
+
+Q1. What should I do if I am charged twice?
+
+Customers should report the duplicate transaction.
+The support team should verify both transactions using the
+order ID, transaction ID, payment date, and charged amount.
+
+Q2. What if payment is deducted but the order is not confirmed?
+
+Customers should provide their transaction reference and order details.
+The payment team should verify the transaction status.
+
+Q3. How can I check my payment status?
+
+Customers can check their order history or contact support
+with their transaction reference.

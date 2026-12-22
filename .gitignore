@@ -1,0 +1,45 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+venv/
+env/
+.venv/
+C:\Users\DELL\SupportIQ\backend\.env
+C:\Users\DELL\SupportIQ\backend\venv
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated vector database
+backend/chroma_db/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend build files
+dist/
+build/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak

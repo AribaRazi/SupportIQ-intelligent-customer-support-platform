@@ -1,0 +1,7 @@
+ACCOUNT SUPPORT
+
+1. Customers should use their registered email address for account-related queries.
+2. For login problems, customers should verify their credentials.
+3. Password reset requests should use the official password recovery process.
+4. Suspicious account activity should be escalated to the security support team.
+5. Never request or store customer passwords or OTPs.
