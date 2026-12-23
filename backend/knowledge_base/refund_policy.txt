@@ -1,0 +1,10 @@
+REFUND POLICY
+
+1. Customers can request refunds for eligible purchases.
+2. Refund requests must be verified against the original transaction.
+3. Duplicate payments should be investigated by the payment support team.
+4. Once approved, refunds are processed to the original payment method.
+5. Refund processing time depends on the payment provider.
+6. Customers may be asked to provide their order ID, transaction ID,
+   payment date, and proof of payment.
+7. Refund approval is subject to transaction verification.
