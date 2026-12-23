@@ -12,3 +12,4 @@ pymysql
 python-dotenv
 groq
 chromadb
+tokenizers<1
