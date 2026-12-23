@@ -41,6 +41,7 @@ app = FastAPI(
 # CORS configuration
 origins = [
     "http://localhost:5173",
+    "https://support-iq-intelligent-customer-sup-beta.vercel.app",
     "https://support-iq-intelligent-customer-sup.vercel.app",
 ]
 
