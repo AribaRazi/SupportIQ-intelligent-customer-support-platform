@@ -1,19 +1,16 @@
 
 from contextlib import asynccontextmanager
-from app.routes import ai
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from app.routes import ai
 
-from app.routes import tickets, predictions
+from app.routes import ai, tickets, predictions
 
 # ML model loading
 from app.services.classification import load_models
 
 # Database imports
 from app.database import Base, engine
-
-# Import database models so SQLAlchemy registers them
 from app.models.ticket import Ticket
 
 
@@ -22,12 +19,10 @@ async def lifespan(app: FastAPI):
 
     # 1. Load trained ML models
     load_models()
-
     print("SupportIQ ML models loaded successfully!")
 
-    # 2. Create MySQL tables if they don't exist
+    # 2. Initialize MySQL tables
     Base.metadata.create_all(bind=engine)
-
     print("SupportIQ database tables initialized!")
 
     yield
@@ -43,10 +38,15 @@ app = FastAPI(
 )
 
 
-# Frontend connection
+# CORS configuration
+origins = [
+    "http://localhost:5173",
+    "https://support-iq-intelligent-customer-sup.vercel.app",
+]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -71,6 +71,7 @@ app.include_router(
     prefix="/api/ai",
     tags=["AI Support"]
 )
+
 
 @app.get("/")
 def home():
