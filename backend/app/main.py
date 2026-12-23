@@ -43,6 +43,7 @@ origins = [
     "http://localhost:5173",
     "https://support-iq-intelligent-customer-sup-beta.vercel.app",
     "https://support-iq-intelligent-customer-sup.vercel.app",
+    "https://support-iq-intelligent-customer-sup-zeta.vercel.app",
 ]
 
 app.add_middleware(
