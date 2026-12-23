@@ -10,6 +10,5 @@ scipy
 sqlalchemy
 pymysql
 python-dotenv
-sentence-transformers
 groq
 chromadb
