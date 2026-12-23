@@ -1,0 +1,8 @@
+ORDER CANCELLATION POLICY
+
+1. Customers can request cancellation of eligible orders.
+2. Cancellation eligibility depends on the current order status.
+3. Orders already dispatched may not be eligible for cancellation.
+4. Customers should provide their order ID when requesting cancellation.
+5. Refunds for successfully cancelled prepaid orders are subject
+   to payment verification and refund processing rules.
